@@ -1,0 +1,41 @@
+1 - O que é um tipo de dados?
+É a natureza ou classificação de um dados
+
+- Para que servem os tipos?
+Para recusar operações inválidas, documentar o código, especializar por tamanho e para melhorar o desempenho
+
+2 - O que você espera que aconteça ao compilar o programa? Por quê?
+Que o terminal retorne um erro, porque há uma operação entre tipos de variavéis diferentes
+
+- Quais são os tipos de operandos na operação de subtração?
+Inteiro e caractere
+
+- Transcreva a mensagem de erro de compilação e a explique.
+error: invalid operands to binary - (have ‘int’ and ‘char *’)
+Ela diz que os operandos são inválidos para operação binária.
+
+3 - 
+    Crie um vetor para guardar 50 temperaturas:
+        int temps[50];
+    As temperaturas variam entre -100 e 100.
+    Leia as 50 temperaturas para o vetor
+    Calcule a média das temperaturas no vetor
+    Exiba a quantidade de leituras acima da média calculada
+    Em vez de int, use o tamanho mais econômico
+        (Mas lembre-se que o "%d" do scanf só funciona com o tipo int.)
+
+Código -> tmp/slide3/exercicio3.c
+
+4 - Qual é a diferença entre tipagem estática e dinâmica?
+Na estática, o tipo é definido antes de rodar o código e na dinâmica é determinado durante a execução do programa.
+
+- Dê exemplos de linguagens que usem tipagem estática e exemplos de linguagens que usem tipagem dinâmica.
+
+Estática - Java e C 
+Dinâmica - Python e JavaScript
+
+- Por quê uma linguagem com tipagem estática é tipicamente mais rápida do que uma com tipagem dinâmica? Justifique usando um exemplo.
+
+Porque o compilador conhece o tipo antes do programa rodar, eliminando erros depois. 
+
+Quando colocamos diferentes tipos de variavéis para uma operação matemática e o erro só é compilado depois como no exercício 2.
