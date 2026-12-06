@@ -10,3 +10,11 @@ Dicas:
     A operação % calcula o resto entre dois valores.
         11 % 4 = 3
     Em C, tipicamente usamos 1 e 0 para representar verdadeiro e falso, respectivamente. 
+
+Resolução -> tmp/slide4/exercicio1.c
+
+2 - Crie uma função todos_os_primos que recebe um inteiro max e exibe todos os primos entre 1 e max.
+
+Use a função eh_primo do exercício anterior sem alterá-la.
+
+Resolução -> tmp/slide4/exercicio2.c
